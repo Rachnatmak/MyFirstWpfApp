@@ -1,0 +1,25 @@
+﻿<Window x:Class="MyFirstWpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MyFirstWpfApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="Type Something here:" FontSize="18"/>
+
+            <TextBlock Text="{Binding MyText, UpdateSourceTrigger=PropertyChanged}"
+                       FontSize="18"
+                       Margin="0,5,0,20"/>
+
+            <TextBlock Text="This is what you typed:" FontSize="18"/>
+            <TextBlock Text="{Binding MyText}"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Foreground="Blue"
+        </StackPanel>
+
+    </Grid>
+</Window>
